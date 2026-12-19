@@ -29,7 +29,7 @@ This project demonstrates front-end web development skills by recreating the vis
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/coderMayank69/cmseducationClone.org.git
+git clone https://github.com/mayankcodes-dev/cmseducationClone.org.git
 ```
 
 2. Navigate to the project directory:
@@ -66,7 +66,7 @@ This project is open source and available under the MIT License.
 
 ## Author
 
-**Mayank** - [GitHub Profile](https://github.com/coderMayank69)
+**Mayank** - [GitHub Profile](https://github.com/mayankcodes-dev)
 
 ---
 
